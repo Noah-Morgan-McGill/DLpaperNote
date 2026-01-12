@@ -1,2 +1,3 @@
-# DLpaperNote
+# DLpaperNote（talk with Gemini)
+
 
